@@ -16,4 +16,8 @@ class MyColors {
   static const Color cardSurfaceColor = Color(0xffffffff);
   static const Color softBrandColor = Color(0xffE2F5F1);
   static const Color accentColor = Color(0xffFFD76A);
+
+  static const Color mySkyBlueColor = Color(0xff78BBFF);
+  static const Color myGreenColor = Color(0xff34E78B);
+  static const Color myCoralColor = Color(0xffEA6F5F);
 }

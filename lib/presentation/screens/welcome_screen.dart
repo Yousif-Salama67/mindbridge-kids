@@ -40,9 +40,14 @@ class WelcomeScreen extends StatelessWidget {
                 ),
               ),
               Gap(16),
-              CustomButton(text: "يلا نبدأ"),
+              CustomButton(
+                text: "يلا نبدأ",
+                onTap: () {
+                  Navigator.pushNamed(context, homeScreenRoute);
+                },
+              ),
               Gap(16),
-              LanguageChanger()
+              LanguageChanger(),
             ],
           ),
         ),

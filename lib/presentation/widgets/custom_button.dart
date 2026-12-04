@@ -7,16 +7,17 @@ class CustomButton extends StatelessWidget {
     super.key,
     required this.text,
     this.backgroundColor = MyColors.primaryColor,
-    this.textColor = MyColors.primaryTextColor,
+    this.textColor = MyColors.primaryTextColor, required this.onTap,
   });
   final String text;
   final Color textColor;
   final Color backgroundColor;
+  final void Function() onTap;
 
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      onTap: () {},
+      onTap: onTap,
       child: Container(
         width: double.infinity,
         height: 60,
