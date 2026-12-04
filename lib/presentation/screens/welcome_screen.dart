@@ -4,6 +4,7 @@ import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/constants/my_text_styles.dart';
 import 'package:mindbridge/constants/strings.dart';
 import 'package:mindbridge/presentation/widgets/custom_button.dart';
+import 'package:mindbridge/presentation/widgets/language_changer.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const new({super.key});
@@ -41,33 +42,7 @@ class WelcomeScreen extends StatelessWidget {
               Gap(16),
               CustomButton(text: "يلا نبدأ"),
               Gap(16),
-              Row(
-                mainAxisAlignment: .center,
-                children: [
-                  Text(
-                    "العربية",
-                    style: MyTextStyles.label.copyWith(
-                      color: MyColors.primaryTextColor,
-                    ),
-                  ),
-                  Gap(16),
-                  Container(
-                    height: 5,
-                    width: 5,
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: MyColors.primaryTextColor
-                    ),
-                  ),
-                  Gap(16),
-                  Text(
-                    "English",
-                    style: MyTextStyles.label.copyWith(
-                      color: MyColors.primaryTextColor,
-                    ),
-                  ),
-                ],
-              ),
+              LanguageChanger()
             ],
           ),
         ),
