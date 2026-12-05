@@ -1,5 +1,6 @@
 const String welcomeScreenRoute = '/';
 const String homeScreenRoute = '/home';
+const String chatScreenRoute = '/chat';
 
 const logoImage = "assets/images/logo.png";
 

@@ -4,20 +4,19 @@ import 'package:mindbridge/constants/my_text_styles.dart';
 import 'package:mindbridge/constants/strings.dart';
 
 class CustomAppBar extends StatelessWidget {
-  const new({super.key, required this.text});
+  const new({super.key, required this.text ,this.textStyle = MyTextStyles.title,
+    this.isLogoFirst = true,});
   final String text;
-
+  final TextStyle textStyle;
+  final bool isLogoFirst;
   @override
   Widget build(BuildContext context) {
+    final logo = Image.asset(logoImage, width: 62);
+    final title = Expanded(
+      child: Text(text, style: textStyle.copyWith(fontWeight: .bold)),
+    );
     return Row(
-      children: [
-        Image.asset(logoImage, width: 62),
-        Gap(16),
-        Text(
-          text,
-          style: MyTextStyles.title.copyWith(fontWeight: .bold),
-        ),
-      ],
+      children:isLogoFirst ? [logo, Gap(16), title] : [title, Gap(16), logo],
     );
   }
 }

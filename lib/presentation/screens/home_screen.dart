@@ -7,6 +7,7 @@ import 'package:mindbridge/presentation/widgets/action_text_box.dart';
 import 'package:mindbridge/presentation/widgets/custom_bottom_nav_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/feature_grid.dart';
+import 'package:mindbridge/constants/strings.dart';
 
 class HomeScreen extends StatefulWidget {
   const new({super.key});
@@ -21,13 +22,22 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       bottomNavigationBar: CustomBottomNavBar(
-    initialIndex: currentIndex,
-    onTap: (index) {
-      setState(() {
-        currentIndex = index;
-      });
-    },
-  ),
+        initialIndex: currentIndex,
+        onTap: (index) {
+          setState(() {
+            currentIndex = index;
+          });
+
+          if (index == 1) {
+            Navigator.pushNamed(context, chatScreenRoute).then((_) {
+              if (!mounted) return;
+              setState(() {
+                currentIndex = 2;
+              });
+            });
+          }
+        },
+      ),
       backgroundColor: MyColors.backgroundColor,
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -60,7 +70,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ActionTextBox(
               desc: "أنا محتاج شخص كبير",
               boxColor: MyColors.actionColor,
-            ),            
+            ),
           ],
         ),        
       ),
