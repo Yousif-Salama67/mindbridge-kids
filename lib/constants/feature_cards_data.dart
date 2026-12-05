@@ -6,6 +6,14 @@ class FeatureCardsData {
 
   static final List<FeatureCardModel> homeFeatures = [
     FeatureCardModel(
+      icon: logoImage,
+      text: 'اتكلم مع بيبو',
+      iconBackColor: MyColors.primaryColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
+    FeatureCardModel(
       icon: smileIcon,
       text: 'عالم المشاعر',
       iconBackColor: MyColors.accentColor,

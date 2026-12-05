@@ -39,40 +39,44 @@ class _HomeScreenState extends State<HomeScreen> {
         },
       ),
       backgroundColor: MyColors.backgroundColor,
-      body: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 16),
-        child: Column(
-          crossAxisAlignment: .start,
-          children: [
-            Gap(60),
-            CustomAppBar(text: "أهلاً يا سليم! 👋"),
-            Gap(16),
-            ActionTextBox(
-              titleText: "عامل إيه النهاردة؟",
-              desc: "أنا هنا أساعدك تعبر عن نفسك.",
-              height: 94,
-            ),
-            Gap(16),
-            Text(
-              "اختار نعمل إيه سوا",
-              style: MyTextStyles.bodyLarge.copyWith(
-                color: MyColors.primaryTextColor,
-                fontWeight: .bold,
-              ),
-            ),
-            FeatureGrid(items: FeatureCardsData.homeFeatures),
-            Gap(16),
-            ActionTextBox(
-              desc: "نشاط مقترح: طابق المشاعر",
-              boxColor: MyColors.actionColor,
-            ),
-            Gap(16),
-            ActionTextBox(
-              desc: "أنا محتاج شخص كبير",
-              boxColor: MyColors.actionColor,
-            ),
-          ],
-        ),        
+      body: SafeArea(
+        child: SingleChildScrollView(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            child: Column(
+              crossAxisAlignment: .start,
+              children: [
+                Gap(24),
+                CustomAppBar(text: "أهلاً يا سليم! 👋"),
+                Gap(16),
+                ActionTextBox(
+                  titleText: "عامل إيه النهاردة؟",
+                  desc: "أنا هنا أساعدك تعبر عن نفسك.",
+                  height: 94,
+                ),
+                Gap(16),
+                Text(
+                  "اختار نعمل إيه سوا",
+                  style: MyTextStyles.bodyLarge.copyWith(
+                    color: MyColors.primaryTextColor,
+                    fontWeight: .bold,
+                  ),
+                ),
+                FeatureGrid(items: FeatureCardsData.homeFeatures),
+                Gap(16),
+                ActionTextBox(
+                  desc: "نشاط مقترح: طابق المشاعر",
+                  boxColor: MyColors.actionColor,
+                ),
+                Gap(16),
+                ActionTextBox(
+                  desc: "أنا محتاج شخص كبير",
+                  boxColor: MyColors.actionColor,
+                ),
+              ],
+            ),        
+          ),
+        ),
       ),
       
     );

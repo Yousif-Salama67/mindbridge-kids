@@ -39,7 +39,7 @@ class _ChatScreenState extends State<ChatScreen> {
               CustomAppBar(
                 text: "اتكلم مع بيبو",
                 textStyle: MyTextStyles.display,
-                isLogoFirst: false,
+                isLogoFirst: true,
               ),
               Gap(24),
               for (final message in messages) ...[
