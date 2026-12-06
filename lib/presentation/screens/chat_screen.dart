@@ -8,6 +8,7 @@ import 'package:mindbridge/presentation/widgets/action_text_box.dart';
 import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/chat_bubble.dart';
 import 'package:mindbridge/presentation/widgets/chat_input_box.dart';
+import 'package:mindbridge/presentation/widgets/custom_bottom_nav_bar.dart';
 
 class ChatScreen extends StatefulWidget {
   const new({super.key});
@@ -17,6 +18,7 @@ class ChatScreen extends StatefulWidget {
 }
 
 class _ChatScreenState extends State<ChatScreen> {
+  int currentIndex = 1;
   late final List<ChatMessageModel> messages = [...ChatData.initialMessages];
 
   void sendReply(String text) {
@@ -28,6 +30,18 @@ class _ChatScreenState extends State<ChatScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      bottomNavigationBar: CustomBottomNavBar(
+        initialIndex: currentIndex,
+        onTap: (index) {
+          setState(() {
+            currentIndex = index;
+          });
+
+          if (index == 2) {
+            Navigator.pop(context); // رجوع للرئيسية
+          }
+        },
+      ),
       backgroundColor: MyColors.backgroundColor,
       body: SafeArea(
         child: SingleChildScrollView(
