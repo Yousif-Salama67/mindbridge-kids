@@ -62,7 +62,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     fontWeight: .bold,
                   ),
                 ),
-                FeatureGrid(items: FeatureCardsData.homeFeatures),
+                FeatureGrid(items: FeatureCardsData.homeFeatures(context)),
                 Gap(16),
                 ActionTextBox(
                   desc: "نشاط مقترح: طابق المشاعر",

@@ -3,7 +3,7 @@ import 'package:mindbridge/constants/strings.dart';
 import 'package:mindbridge/presentation/screens/home_screen.dart';
 import 'package:mindbridge/presentation/screens/welcome_screen.dart';
 import 'package:mindbridge/presentation/screens/chat_screen.dart';
-
+import 'package:mindbridge/presentation/screens/feelings_screen.dart';
 class AppRouter {
   Route? generateRoute(RouteSettings settings) {
     switch (settings.name) {
@@ -15,6 +15,8 @@ class AppRouter {
 
       case chatScreenRoute:
         return MaterialPageRoute(builder: (_) => ChatScreen());
+      case feelingsScreenRoute: 
+        return MaterialPageRoute(builder: (_) => FeelingsScreen());
       default:
         return null;
     }

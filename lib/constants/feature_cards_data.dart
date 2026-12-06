@@ -1,10 +1,11 @@
 import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/constants/strings.dart';
 import 'package:mindbridge/data/models/feature_card_model.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FeatureCardsData {
 
-  static final List<FeatureCardModel> homeFeatures = [
+  static  List<FeatureCardModel> homeFeatures (BuildContext context) => [
     FeatureCardModel(
       icon: logoImage,
       text: 'اتكلم مع بيبو',
@@ -19,7 +20,7 @@ class FeatureCardsData {
       iconBackColor: MyColors.accentColor,
       iconSize: 24,
       iconShapeSize: 40,
-      onTap: () {},
+      onTap: () => Navigator.pushNamed(context, feelingsScreenRoute),
     ),
     FeatureCardModel(
       icon: chatIcon,
@@ -57,8 +58,53 @@ class FeatureCardsData {
   ];
 
   static final List<FeatureCardModel> feelingsFeatures = [
-    
+    FeatureCardModel(
+      icon: smileIcon,
+      text: 'سعيد',
+      iconBackColor: MyColors.accentColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
+    FeatureCardModel(
+      icon: sadIcon,
+      text: 'حزين',
+      iconBackColor: MyColors.alternateColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
+    FeatureCardModel(
+      icon: angryIcon,
+      text: 'غاضب',
+      iconBackColor: MyColors.actionColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
+    FeatureCardModel(
+      icon: questionIcon,
+      text: 'خائف',
+      iconBackColor: MyColors.secondaryColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
+    FeatureCardModel(
+      icon: calmIcon,
+      text: 'هادئ',
+      iconBackColor: MyColors.softBrandColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
+    FeatureCardModel(
+      icon: questionIcon,
+      text: 'محتار',
+      iconBackColor: MyColors.actionColor,
+      iconSize: 24,
+      iconShapeSize: 40,
+      onTap: () {},
+    ),
   ];
-
-
 }

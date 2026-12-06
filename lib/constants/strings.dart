@@ -1,6 +1,7 @@
 const String welcomeScreenRoute = '/';
 const String homeScreenRoute = '/home';
 const String chatScreenRoute = '/chat';
+const String feelingsScreenRoute = '/feelings';
 
 const logoImage = "assets/images/logo.png";
 
@@ -14,3 +15,7 @@ const profileIcon = "assets/icons/profile.svg";
 const progressIcon = "assets/icons/progress.svg";
 const favoriteIcon = "assets/icons/Favorite.svg";
 const activityIcon = "assets/icons/chat.svg";
+const sadIcon = "assets/icons/sad.png";
+const angryIcon = "assets/icons/angry.png";
+const calmIcon = "assets/icons/calm.png";
+const questionIcon = "assets/icons/question.png";
