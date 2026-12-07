@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/data/models/feature_card_model.dart';
 import 'package:mindbridge/presentation/widgets/feature_card.dart';
 
@@ -9,12 +10,14 @@ class FeatureGrid extends StatelessWidget {
     this.crossAxisCount = 2,
     this.spacing = 12,
     this.childAspectRatio = 1.9,
+    this.iconColor = MyColors.cardSurfaceColor,
   });
 
   final List<FeatureCardModel> items;
   final int crossAxisCount;
   final double spacing;
   final double childAspectRatio;
+  final Color iconColor;
 
   @override
   Widget build(BuildContext context) {
@@ -34,6 +37,7 @@ class FeatureGrid extends StatelessWidget {
         return FeatureCard(
           iconBackColor: item.iconBackColor,
           icon: item.icon,
+          iconColor: iconColor,
           text: item.text,
           iconSize: item.iconSize,
           iconShapeSize: item.iconShapeSize,

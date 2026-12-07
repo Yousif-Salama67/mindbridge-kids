@@ -2,6 +2,7 @@ const String welcomeScreenRoute = '/';
 const String homeScreenRoute = '/home';
 const String chatScreenRoute = '/chat';
 const String feelingsScreenRoute = '/feelings';
+const String expressWithPicturesScreenRoute = '/express_with_pictures_screen';
 
 const logoImage = "assets/images/logo.png";
 
@@ -19,3 +20,11 @@ const sadIcon = "assets/icons/sad.png";
 const angryIcon = "assets/icons/angry.png";
 const calmIcon = "assets/icons/calm.png";
 const questionIcon = "assets/icons/question.png";
+
+const checkIcon = "assets/icons/check.png";
+const minusIcon = "assets/icons/minus.png";
+const plusIcon = "assets/icons/plus.png";
+const userIcon = "assets/icons/user.png";
+const waterIcon = "assets/icons/water.png";
+const xIcon = "assets/icons/x.png";
+const pauseIcon = "assets/icons/pause.png";

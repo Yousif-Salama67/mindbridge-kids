@@ -13,10 +13,13 @@ class FeatureCard extends StatelessWidget {
     required this.iconSize,
     this.iconShap = BoxShape.circle,
     required this.itVertical,
-    required this.iconShapeSize, required this.onTap,
+    required this.iconShapeSize,
+    required this.onTap,
+    required this.iconColor,
   });
   final Color iconBackColor;
   final String icon;
+  final Color iconColor;
   final double iconShapeSize;
   final double iconSize;
   final BoxShape iconShap;
@@ -41,6 +44,7 @@ class FeatureCard extends StatelessWidget {
                 children: [
                   IconCardShape(
                     icon: icon,
+                    iconColor: iconColor,
                     iconBackColor: iconBackColor,
                     iconShapeSize: iconShapeSize,
                     iconShape: iconShap,
@@ -57,10 +61,11 @@ class FeatureCard extends StatelessWidget {
                 ],
               )
             : Row(
-                crossAxisAlignment: .start,
+                crossAxisAlignment: .center,
                 children: [
                   IconCardShape(
                     icon: icon,
+                    iconColor: iconColor,
                     iconBackColor: iconBackColor,
                     iconShapeSize: iconShapeSize,
                     iconShape: iconShap,

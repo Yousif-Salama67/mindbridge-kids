@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:mindbridge/constants/strings.dart';
+import 'package:mindbridge/presentation/screens/express_with_pictures_screen.dart';
 import 'package:mindbridge/presentation/screens/home_screen.dart';
 import 'package:mindbridge/presentation/screens/welcome_screen.dart';
 import 'package:mindbridge/presentation/screens/chat_screen.dart';
@@ -15,8 +16,13 @@ class AppRouter {
 
       case chatScreenRoute:
         return MaterialPageRoute(builder: (_) => ChatScreen());
+
       case feelingsScreenRoute: 
         return MaterialPageRoute(builder: (_) => FeelingsScreen());
+      
+      case expressWithPicturesScreenRoute: 
+        return MaterialPageRoute(builder: (_) => ExpressWithPicturesScreen());
+      
       default:
         return null;
     }

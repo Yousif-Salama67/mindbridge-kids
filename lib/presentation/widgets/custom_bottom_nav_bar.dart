@@ -29,6 +29,7 @@ class _CustomBottomNavBarState extends State<CustomBottomNavBar> {
     super.initState();
     currentIndex = widget.initialIndex;
   }
+
   @override
   void didUpdateWidget(covariant CustomBottomNavBar oldWidget) {
     super.didUpdateWidget(oldWidget);
@@ -36,6 +37,7 @@ class _CustomBottomNavBarState extends State<CustomBottomNavBar> {
       currentIndex = widget.initialIndex;
     }
   }
+
   void changeTab(int index) {
     if (currentIndex == index) return;
 

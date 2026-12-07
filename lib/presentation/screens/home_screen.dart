@@ -38,6 +38,7 @@ class _HomeScreenState extends State<HomeScreen> {
           }
         },
       ),
+      appBar: CustomAppBar(text: "أهلاً يا سليم! 👋"),
       backgroundColor: MyColors.backgroundColor,
       body: SafeArea(
         child: SingleChildScrollView(
@@ -46,9 +47,7 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Column(
               crossAxisAlignment: .start,
               children: [
-                Gap(24),
-                CustomAppBar(text: "أهلاً يا سليم! 👋"),
-                Gap(16),
+                Gap(8),
                 ActionTextBox(
                   titleText: "عامل إيه النهاردة؟",
                   desc: "أنا هنا أساعدك تعبر عن نفسك.",
@@ -62,6 +61,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     fontWeight: .bold,
                   ),
                 ),
+                Gap(16),
                 FeatureGrid(items: FeatureCardsData.homeFeatures(context)),
                 Gap(16),
                 ActionTextBox(
