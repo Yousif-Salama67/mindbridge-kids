@@ -30,7 +30,6 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget{
         title: title,
         leading: logo,
         backgroundColor: MyColors.backgroundColor,
-        
       ),
     );
   }

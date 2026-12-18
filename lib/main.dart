@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:material_ui/material_ui.dart' hide GlobalMaterialLocalizations;
 import 'package:mindbridge/app_router.dart';
 import 'package:mindbridge/constants/my_colors.dart';
 

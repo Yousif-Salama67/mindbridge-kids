@@ -2,7 +2,7 @@ import 'package:flutter/animation.dart';
 
 class MyColors {
   static const Color primaryColor = Color(0xff55C9C0);
-  static const Color secondaryColor = Color(0xffB9A8F5);
+  static const Color secondaryColor = Color(0xFFF3EEFF);
 
   static const Color backgroundColor = Color(0xffFFF9F0);
   static const Color alternateColor = Color(0xffE9F4FF);
@@ -15,7 +15,7 @@ class MyColors {
 
   static const Color cardSurfaceColor = Color(0xffffffff);
   static const Color softBrandColor = Color(0xffE2F5F1);
-  static const Color accentColor = Color(0xffFFD76A);
+  static const Color accentColor = Color(0xFFFFF6D6);
 
   static const Color mySkyBlueColor = Color(0xff78BBFF);
   static const Color myGreenColor = Color(0xff34E78B);
