@@ -6,10 +6,11 @@ class FeatureCardModel {
   final String? desc;
   final Color cardColor;
   final Color iconBackColor;
+  final Color? titleColor;
   final double iconSize;
   final double iconShapeSize;
   final BoxShape? iconShape;
-  final bool isVertical;
+  final bool isCenter;
   final VoidCallback onTap;
 
   const FeatureCardModel({
@@ -19,9 +20,10 @@ class FeatureCardModel {
     required this.iconSize,
     required this.iconShapeSize,
     this.iconShape,
-    this.isVertical = true,
+    this.isCenter = true,
     required this.onTap,
     required this.cardColor,
-    required this.desc,
+    this.desc,
+    this.titleColor,
   });
 }

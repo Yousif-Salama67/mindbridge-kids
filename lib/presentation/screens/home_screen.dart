@@ -2,8 +2,8 @@ import 'package:gap/gap.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mindbridge/constants/feature_cards_data.dart';
 import 'package:mindbridge/constants/my_colors.dart';
-import 'package:mindbridge/constants/my_text_styles.dart';
 import 'package:mindbridge/presentation/widgets/bebo_avatar.dart';
+import 'package:mindbridge/presentation/widgets/bebo_banner.dart';
 import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_bottom_nav_bar.dart';
 import 'package:mindbridge/presentation/widgets/feature_grid.dart';
@@ -26,17 +26,19 @@ class HomeScreen extends StatelessWidget {
         ),
         title: "مايند بريدج",
         subtitle: "أهلاً يا نور",
-        actions: const [
+        actions: [
           QuickActionButton(
             height: 45,
             backColor: MyColors.alternateColor,
             icon: supportIcon,
             lable: "مساعدة",
+            onTap: (){},
           ),
           QuickActionButton(
             height: 45,
             backColor: MyColors.cardSurfaceColor,
             icon: lockIcon,
+            onTap: (){}
           ),
         ],
       ),
@@ -47,7 +49,13 @@ class HomeScreen extends StatelessWidget {
           child: Column(
             children: [
               Gap(16),
-              _HomeBanner(),
+              BeboBanner(
+                height: 110,
+                backColor: MyColors.softBrandColor,
+                logoSize: 60,
+                title: "جاهز نتمرن سوا؟",
+                desc: "اختار الحاجة اللي تحب تبدأ بيها دلوقتي.",
+              ),
               Gap(16),
               Expanded(
                 child: SingleChildScrollView(
@@ -60,47 +68,6 @@ class HomeScreen extends StatelessWidget {
               ),
             ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-class _HomeBanner extends StatelessWidget {
-  const new();
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      height: 110,
-      padding: EdgeInsets.symmetric(horizontal: 8, vertical: 8),
-      decoration: BoxDecoration(
-        color: MyColors.softBrandColor,
-        borderRadius: BorderRadius.circular(24),
-        border: Border.all(width: 0.5, color: MyColors.borderColor),
-      ),
-      child: Center(
-        child: Row(
-          children: [
-            Image.asset(logoImage, width: 60),
-            Gap(16),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: .start,
-                mainAxisAlignment: .center,
-                children: [
-                  Text(
-                    "جاهز نتمرن سوا؟",
-                    style: MyTextStyles.bodyLarge.copyWith(fontWeight: .bold),
-                  ),
-                  Text(
-                    "اختار الحاجة اللي تحب تبدأ بيها دلوقتي.",
-                    style: MyTextStyles.body,
-                  ),
-                ],
-              ),
-            ),
-          ],
         ),
       ),
     );

@@ -13,6 +13,7 @@ class QuickActionButton extends StatelessWidget {
     this.lable,
     this.isBorder = true,
     this.lableTextStyle = MyTextStyles.caption,
+    required this.onTap,
   });
   final double height;
   final Color backColor;
@@ -20,36 +21,38 @@ class QuickActionButton extends StatelessWidget {
   final String? lable;
   final TextStyle lableTextStyle;
   final bool isBorder;
+  final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
-    return Container(
-      height: height,
-      padding: EdgeInsets.symmetric(horizontal: 12,),
-      decoration: BoxDecoration(
-        color: backColor,
-        borderRadius: BorderRadius.circular(24),
-        border: isBorder
-            ? Border.all(width: 1.2, color: MyColors.borderColor)
-            : null,
-      ),
-      child: Center(
-        child: Row(
-          children: [
-            icon != null
-                ? SvgPicture.asset(
-                    icon!,
-                    colorFilter: const ColorFilter.mode(
-                      MyColors.primaryTextColor,
-                      BlendMode.srcIn,
-                    ),
-                    width: 20,
-                  )
-                : SizedBox(),
-            lable != null && icon != null ? Gap(6) : SizedBox(),
-            lable != null
-                ? Text(lable!, style: lableTextStyle)
-                : SizedBox(),
-          ],
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        height: height,
+        padding: EdgeInsets.symmetric(horizontal: 12),
+        decoration: BoxDecoration(
+          color: backColor,
+          borderRadius: BorderRadius.circular(24),
+          border: isBorder
+              ? Border.all(width: 1.2, color: MyColors.borderColor)
+              : null,
+        ),
+        child: Center(
+          child: Row(
+            children: [
+              icon != null
+                  ? SvgPicture.asset(
+                      icon!,
+                      colorFilter: const ColorFilter.mode(
+                        MyColors.primaryTextColor,
+                        BlendMode.srcIn,
+                      ),
+                      width: 20,
+                    )
+                  : SizedBox(),
+              lable != null && icon != null ? Gap(6) : SizedBox(),
+              lable != null ? Text(lable!, style: lableTextStyle) : SizedBox(),
+            ],
+          ),
         ),
       ),
     );

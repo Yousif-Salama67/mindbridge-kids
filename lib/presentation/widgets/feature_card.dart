@@ -17,16 +17,20 @@ class FeatureCard extends StatelessWidget {
     required this.onTap,
     required this.iconColor,
     this.desc,
+    this.isCenter = true,
+    this.titleColor = MyColors.primaryTextColor,
   });
   final Color cardColor;
   final Color iconBackColor;
   final String icon;
   final Color iconColor;
+  final Color? titleColor;
   final double iconShapeSize;
   final double iconSize;
   final BoxShape? iconShap;
   final String text;
   final String? desc;
+  final bool isCenter;
   final void Function() onTap;
 
   @override
@@ -34,14 +38,14 @@ class FeatureCard extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        padding: EdgeInsets.all(16),
+        padding: isCenter ? EdgeInsets.all(24) : EdgeInsets.all(16),
         decoration: BoxDecoration(
           border: Border.all(color: MyColors.actionColor, width: 1.6),
           borderRadius: BorderRadius.circular(24),
           color: cardColor,
         ),
         child: Column(
-          crossAxisAlignment: .start,
+          crossAxisAlignment: isCenter ? .center : .start,
           children: [
             IconCardShape(
               icon: icon,
@@ -55,18 +59,20 @@ class FeatureCard extends StatelessWidget {
             Text(
               text,
               style: MyTextStyles.body.copyWith(
-                color: MyColors.primaryTextColor,
+                color: titleColor,
                 fontWeight: FontWeight.bold,
               ),
             ),
             desc != null ? Gap(8) : SizedBox(),
-            desc != null ? Text(
-              desc!,
-              style: MyTextStyles.caption.copyWith(
-                color: MyColors.primaryTextColor,
-                fontWeight: FontWeight.bold,
-              ),
-            ) : SizedBox(),
+            desc != null
+                ? Text(
+                    desc!,
+                    style: MyTextStyles.caption.copyWith(
+                      color: MyColors.primaryTextColor,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  )
+                : SizedBox(),
           ],
         ),
       ),

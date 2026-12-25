@@ -17,11 +17,12 @@ class WelcomeScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyColors.backgroundColor,
       appBar: CustomAppBar(
-                leadingWidget: const QuickActionButton(
+                leadingWidget: QuickActionButton(
                   height: 45,
                   backColor: MyColors.primaryColor,
                   lable: "M",
                   lableTextStyle: MyTextStyles.title,
+                  onTap: (){},
                 ),
                 title: "مايند بريدج",
                 subtitle: "MindBridge Kids",
@@ -32,6 +33,7 @@ class WelcomeScreen extends StatelessWidget {
                     backColor: MyColors.cardSurfaceColor,
                     icon: lockIcon,
                     lable: "ولي الأمر",
+                    onTap: (){},
                   ),
                 ],
               ),
@@ -79,7 +81,7 @@ class WelcomeScreen extends StatelessWidget {
 }
 
 class _WrapScreenTags extends StatelessWidget {
-  const new({super.key});
+  const new();
 
   @override
   Widget build(BuildContext context) {

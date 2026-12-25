@@ -31,3 +31,5 @@ const pauseIcon = "assets/icons/pause.png";
 
 const lockIcon = "assets/icons/lock.svg";
 const supportIcon = "assets/icons/support.svg";
+const arrowIcon = "assets/icons/arrow.svg";
+const soundIcon = "assets/icons/sound.svg";

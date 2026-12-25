@@ -21,7 +21,8 @@ class MyColors {
   static const Color myGreenColor = Color(0xff34E78B);
   static const Color myCoralColor = Color(0xffEA6F5F);
   static const Color myBluelColor = Color(0xff0088FF);
-  static const Color myRedlColor = Color(0xffFF2D55);
+  static const Color myRedlColor = Color(0xff8C2D22);
+  static const Color mySoftRedlColor = Color(0xffFDE8E6);
 
   static const Color borderColor = Color(0xffD0D9E3);
 }
