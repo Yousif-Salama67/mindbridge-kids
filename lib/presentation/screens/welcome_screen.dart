@@ -4,9 +4,10 @@ import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/constants/my_text_styles.dart';
 import 'package:mindbridge/constants/strings.dart';
 import 'package:mindbridge/presentation/widgets/bebo_avatar.dart';
+import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_button.dart';
 import 'package:mindbridge/presentation/widgets/feature_tag.dart';
-import 'package:mindbridge/presentation/widgets/welcome_appbar.dart';
+import 'package:mindbridge/presentation/widgets/quick_action_button.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const new({super.key});
@@ -15,14 +16,32 @@ class WelcomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: MyColors.backgroundColor,
+      appBar: CustomAppBar(
+                leadingWidget: const QuickActionButton(
+                  height: 45,
+                  backColor: MyColors.primaryColor,
+                  lable: "M",
+                  lableTextStyle: MyTextStyles.title,
+                ),
+                title: "مايند بريدج",
+                subtitle: "MindBridge Kids",
+                boldTextPosition: .first,
+                actions: [
+                  QuickActionButton(
+                    height: 45,
+                    backColor: MyColors.cardSurfaceColor,
+                    icon: lockIcon,
+                    lable: "ولي الأمر",
+                  ),
+                ],
+              ),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
           child: Column(
             children: [
-              const WelcomeAppbar(),
               const Spacer(),
-              const BeboAvatar(width: 210,height: 210,avatarWidth: 140,),
+              const BeboAvatar(width: 210, height: 210, avatarWidth: 140),
               const Gap(16),
               Text(
                 "أهلا بيك مع بيبو!",

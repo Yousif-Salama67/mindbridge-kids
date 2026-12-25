@@ -4,6 +4,7 @@ import 'package:mindbridge/constants/feature_cards_data.dart';
 import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/constants/my_text_styles.dart';
 import 'package:mindbridge/presentation/widgets/bebo_avatar.dart';
+import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_bottom_nav_bar.dart';
 import 'package:mindbridge/presentation/widgets/feature_grid.dart';
 import 'package:mindbridge/constants/strings.dart';
@@ -16,24 +17,48 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: MyColors.backgroundColor,
+      appBar: CustomAppBar(
+        leadingWidget: const BeboAvatar(
+          width: 45,
+          height: 45,
+          avatarWidth: 28,
+          shape: BoxShape.circle,
+        ),
+        title: "مايند بريدج",
+        subtitle: "أهلاً يا نور",
+        actions: const [
+          QuickActionButton(
+            height: 45,
+            backColor: MyColors.alternateColor,
+            icon: supportIcon,
+            lable: "مساعدة",
+          ),
+          QuickActionButton(
+            height: 45,
+            backColor: MyColors.cardSurfaceColor,
+            icon: lockIcon,
+          ),
+        ],
+      ),
       bottomNavigationBar: CustomBottomNavBar(),
       body: SafeArea(
-        child: SingleChildScrollView(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
-            child: Column(
-              children: [
-                _HomeAppBar(),
-                Gap(80),
-                _HomeBanner(),
-                Gap(16),
-                FeatureGrid(
-                  items: FeatureCardsData.homeFeatures(context),
-                  iconColor: MyColors.primaryTextColor,
-                  childAspectRatio: 1.01,
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+          child: Column(
+            children: [
+              Gap(16),
+              _HomeBanner(),
+              Gap(16),
+              Expanded(
+                child: SingleChildScrollView(
+                  child: FeatureGrid(
+                    items: FeatureCardsData.homeFeatures(context),
+                    iconColor: MyColors.primaryTextColor,
+                    childAspectRatio: 1.01,
+                  ),
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
       ),
@@ -41,50 +66,8 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-class _HomeAppBar extends StatelessWidget {
-  const new({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      children: [
-        const BeboAvatar(
-          width: 45,
-          height: 45,
-          shape: BoxShape.circle,
-          avatarWidth: 28,
-        ),
-        const Gap(8),
-        Column(
-          crossAxisAlignment: .start,
-          children: [
-            Text("مايند بريدج", style: MyTextStyles.caption),
-            Text(
-              "أهلاً يا نور",
-              style: MyTextStyles.body.copyWith(fontWeight: .w600),
-            ),
-          ],
-        ),
-        const Spacer(),
-        const QuickActionButton(
-          height: 45,
-          backColor: MyColors.alternateColor,
-          icon: supportIcon,
-          lable: "مساعدة",
-        ),
-        const Gap(8),
-        const QuickActionButton(
-          height: 45,
-          backColor: MyColors.cardSurfaceColor,
-          icon: lockIcon,
-        ),
-      ],
-    );
-  }
-}
-
 class _HomeBanner extends StatelessWidget {
-  const new({super.key});
+  const new();
 
   @override
   Widget build(BuildContext context) {

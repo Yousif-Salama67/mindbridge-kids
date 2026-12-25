@@ -9,37 +9,45 @@ class QuickActionButton extends StatelessWidget {
     super.key,
     required this.height,
     required this.backColor,
-    required this.icon,
+    this.icon,
     this.lable,
+    this.isBorder = true,
+    this.lableTextStyle = MyTextStyles.caption,
   });
   final double height;
   final Color backColor;
-  final String icon;
+  final String? icon;
   final String? lable;
+  final TextStyle lableTextStyle;
+  final bool isBorder;
   @override
   Widget build(BuildContext context) {
     return Container(
       height: height,
-      padding: EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+      padding: EdgeInsets.symmetric(horizontal: 12,),
       decoration: BoxDecoration(
         color: backColor,
         borderRadius: BorderRadius.circular(24),
-        border: Border.all(width: 1.2, color: MyColors.borderColor),
+        border: isBorder
+            ? Border.all(width: 1.2, color: MyColors.borderColor)
+            : null,
       ),
       child: Center(
         child: Row(
           children: [
-            SvgPicture.asset(
-              icon,
-              colorFilter: const ColorFilter.mode(
-                MyColors.primaryTextColor,
-                BlendMode.srcIn,
-              ),
-              width: 20,
-            ),
-            lable != null ? Gap(6) : SizedBox(),
+            icon != null
+                ? SvgPicture.asset(
+                    icon!,
+                    colorFilter: const ColorFilter.mode(
+                      MyColors.primaryTextColor,
+                      BlendMode.srcIn,
+                    ),
+                    width: 20,
+                  )
+                : SizedBox(),
+            lable != null && icon != null ? Gap(6) : SizedBox(),
             lable != null
-                ? Text(lable!, style: MyTextStyles.label)
+                ? Text(lable!, style: lableTextStyle)
                 : SizedBox(),
           ],
         ),
