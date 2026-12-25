@@ -7,24 +7,26 @@ import 'package:mindbridge/presentation/widgets/icon_card_shape.dart';
 class FeatureCard extends StatelessWidget {
   const new({
     super.key,
+    required this.cardColor,
     required this.iconBackColor,
     required this.icon,
     required this.text,
     required this.iconSize,
-    this.iconShap = BoxShape.circle,
-    required this.itVertical,
+    this.iconShap,
     required this.iconShapeSize,
     required this.onTap,
     required this.iconColor,
+    this.desc,
   });
+  final Color cardColor;
   final Color iconBackColor;
   final String icon;
   final Color iconColor;
   final double iconShapeSize;
   final double iconSize;
-  final BoxShape iconShap;
+  final BoxShape? iconShap;
   final String text;
-  final bool itVertical;
+  final String? desc;
   final void Function() onTap;
 
   @override
@@ -32,55 +34,41 @@ class FeatureCard extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        padding: EdgeInsets.all(8),
+        padding: EdgeInsets.all(16),
         decoration: BoxDecoration(
           border: Border.all(color: MyColors.actionColor, width: 1.6),
-          borderRadius: BorderRadius.circular(20),
-          color: MyColors.cardSurfaceColor,
+          borderRadius: BorderRadius.circular(24),
+          color: cardColor,
         ),
-        child: itVertical
-            ? Column(
-                crossAxisAlignment: .start,
-                children: [
-                  IconCardShape(
-                    icon: icon,
-                    iconColor: iconColor,
-                    iconBackColor: iconBackColor,
-                    iconShapeSize: iconShapeSize,
-                    iconShape: iconShap,
-                    iconSize: iconSize,
-                  ),
-                  Gap(8),
-                  Text(
-                    text,
-                    style: MyTextStyles.label.copyWith(
-                      color: MyColors.primaryTextColor,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                ],
-              )
-            : Row(
-                crossAxisAlignment: .center,
-                children: [
-                  IconCardShape(
-                    icon: icon,
-                    iconColor: iconColor,
-                    iconBackColor: iconBackColor,
-                    iconShapeSize: iconShapeSize,
-                    iconShape: iconShap,
-                    iconSize: iconSize,
-                  ),
-                  Gap(8),
-                  Text(
-                    text,
-                    style: MyTextStyles.label.copyWith(
-                      color: MyColors.primaryTextColor,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                ],
+        child: Column(
+          crossAxisAlignment: .start,
+          children: [
+            IconCardShape(
+              icon: icon,
+              iconColor: iconColor,
+              iconBackColor: iconBackColor,
+              iconShapeSize: iconShapeSize,
+              iconShape: iconShap,
+              iconSize: iconSize,
+            ),
+            Spacer(),
+            Text(
+              text,
+              style: MyTextStyles.body.copyWith(
+                color: MyColors.primaryTextColor,
+                fontWeight: FontWeight.bold,
               ),
+            ),
+            desc != null ? Gap(8) : SizedBox(),
+            desc != null ? Text(
+              desc!,
+              style: MyTextStyles.caption.copyWith(
+                color: MyColors.primaryTextColor,
+                fontWeight: FontWeight.bold,
+              ),
+            ) : SizedBox(),
+          ],
+        ),
       ),
     );
   }

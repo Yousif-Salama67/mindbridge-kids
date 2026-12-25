@@ -36,13 +36,14 @@ class FeatureGrid extends StatelessWidget {
 
         return FeatureCard(
           iconBackColor: item.iconBackColor,
+          cardColor: item.cardColor,
           icon: item.icon,
           iconColor: iconColor,
           text: item.text,
+          desc: item.desc!,
           iconSize: item.iconSize,
           iconShapeSize: item.iconShapeSize,
           iconShap: item.iconShape,
-          itVertical: item.isVertical,
           onTap: item.onTap,
         );
       },

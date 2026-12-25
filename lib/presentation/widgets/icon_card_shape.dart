@@ -1,12 +1,11 @@
 import 'package:flutter/widgets.dart';
-import 'package:mindbridge/constants/my_colors.dart';
 
 class IconCardShape extends StatelessWidget {
   const new({
     super.key,
     required this.icon,
     required this.iconBackColor,
-    this.iconShape = BoxShape.circle,
+    this.iconShape,
     required this.iconShapeSize,
     required this.iconSize,
     required this.iconColor,
@@ -15,7 +14,7 @@ class IconCardShape extends StatelessWidget {
   final String icon;
   final Color iconColor;
   final Color iconBackColor;
-  final BoxShape iconShape;
+  final BoxShape? iconShape;
   final double iconShapeSize;
   final double iconSize;
 
@@ -24,7 +23,11 @@ class IconCardShape extends StatelessWidget {
     return Container(
       width: iconShapeSize,
       height: iconShapeSize,
-      decoration: BoxDecoration(color: iconBackColor, shape: iconShape),
+      decoration: BoxDecoration(
+        color: iconBackColor, 
+        shape: iconShape !=null ? iconShape! : BoxShape.rectangle,
+        borderRadius: iconShape != BoxShape.circle ? BorderRadius.circular(16) : null
+      ),
       child: Center(
         child: Image.asset(icon, width: iconSize, color: iconColor),
       ),

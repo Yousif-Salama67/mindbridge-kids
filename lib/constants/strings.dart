@@ -28,3 +28,6 @@ const userIcon = "assets/icons/user.png";
 const waterIcon = "assets/icons/water.png";
 const xIcon = "assets/icons/x.png";
 const pauseIcon = "assets/icons/pause.png";
+
+const lockIcon = "assets/icons/lock.svg";
+const supportIcon = "assets/icons/support.svg";

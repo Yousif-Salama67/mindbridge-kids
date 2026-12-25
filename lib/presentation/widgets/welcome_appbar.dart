@@ -2,6 +2,8 @@ import 'package:gap/gap.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/constants/my_text_styles.dart';
+import 'package:mindbridge/constants/strings.dart';
+import 'package:mindbridge/presentation/widgets/quick_action_button.dart';
 
 class WelcomeAppbar extends StatelessWidget {
   const new({super.key});
@@ -11,8 +13,8 @@ class WelcomeAppbar extends StatelessWidget {
     return Row(
       children: [
         Container(
-          width: 44,
-          height: 44,
+          width: 45,
+          height: 45,
           decoration: BoxDecoration(
             color: MyColors.primaryColor,
             shape: BoxShape.circle,
@@ -36,25 +38,7 @@ class WelcomeAppbar extends StatelessWidget {
           ],
         ),
         Spacer(),
-        Container(
-          width: 120,
-          height: 50,
-          padding: EdgeInsets.all(8),
-          decoration: BoxDecoration(
-            color: MyColors.cardSurfaceColor,
-            borderRadius: BorderRadius.circular(24),
-            border: Border.all(width: 1.2, color: MyColors.borderColor),
-          ),
-          child: Center(
-            child: Row(
-              children: [
-                Icon(Icons.lock_outline, color: MyColors.primaryTextColor),
-                Gap(8),
-                Text("ولي الأمر", style: MyTextStyles.label),
-              ],
-            ),
-          ),
-        ),
+        QuickActionButton(height: 45, backColor: MyColors.cardSurfaceColor, icon: lockIcon, lable: "ولي الأمر")
       ],
     );
   }

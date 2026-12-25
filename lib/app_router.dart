@@ -17,11 +17,11 @@ class AppRouter {
       case chatScreenRoute:
         return MaterialPageRoute(builder: (_) => ChatScreen());
 
-      case feelingsScreenRoute: 
-        return MaterialPageRoute(builder: (_) => FeelingsScreen());
+      // case feelingsScreenRoute: 
+      //   return MaterialPageRoute(builder: (_) => FeelingsScreen());
       
-      case expressWithPicturesScreenRoute: 
-        return MaterialPageRoute(builder: (_) => ExpressWithPicturesScreen());
+      // case expressWithPicturesScreenRoute: 
+      //   return MaterialPageRoute(builder: (_) => ExpressWithPicturesScreen());
       
       default:
         return null;
