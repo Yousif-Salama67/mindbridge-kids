@@ -34,3 +34,4 @@ const supportIcon = "assets/icons/support.svg";
 const arrowIcon = "assets/icons/arrow.svg";
 const soundIcon = "assets/icons/sound.svg";
 const playIcon = "assets/icons/pause.svg";
+const progIcon = "assets/icons/progress.png";
