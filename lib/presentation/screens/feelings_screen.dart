@@ -21,6 +21,7 @@ class FeelingsScreen extends StatelessWidget {
           height: 45,
           backColor: MyColors.cardSurfaceColor,
           icon: arrowIcon,
+          shape: .circle,
           onTap: () => Navigator.pop(context),
         ),
         title: "عالم المشاعر",
@@ -30,12 +31,14 @@ class FeelingsScreen extends StatelessWidget {
             height: 45,
             backColor: MyColors.accentColor,
             icon: soundIcon,
+            shape: .circle,
             onTap: (){}
           ),
           QuickActionButton(
             height: 45,
             backColor: MyColors.alternateColor,
             icon: supportIcon,
+            shape: .circle,
             onTap: (){}
           ),
         ],

@@ -2,7 +2,7 @@ const String welcomeScreenRoute = '/';
 const String homeScreenRoute = '/home';
 const String chatScreenRoute = '/chat';
 const String feelingsScreenRoute = '/feelings';
-const String expressWithPicturesScreenRoute = '/express_with_pictures_screen';
+const String activitiesScreenRoute = '/activities';
 
 const logoImage = "assets/images/logo.png";
 
@@ -33,3 +33,4 @@ const lockIcon = "assets/icons/lock.svg";
 const supportIcon = "assets/icons/support.svg";
 const arrowIcon = "assets/icons/arrow.svg";
 const soundIcon = "assets/icons/sound.svg";
+const playIcon = "assets/icons/pause.svg";

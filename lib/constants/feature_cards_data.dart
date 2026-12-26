@@ -49,7 +49,7 @@ class FeatureCardsData {
       iconSize: 24,
       iconShapeSize: 50,
       isCenter: false,
-      onTap: () => Navigator.pushNamed(context, expressWithPicturesScreenRoute),
+      onTap: (){}
     ),
     FeatureCardModel(
       icon: gameIcon,
@@ -60,7 +60,7 @@ class FeatureCardsData {
       iconSize: 24,
       iconShapeSize: 50,
       isCenter: false,
-      onTap: () {},
+      onTap: () => Navigator.pushNamed(context, activitiesScreenRoute),
     ),
     FeatureCardModel(
       icon: handIcon,

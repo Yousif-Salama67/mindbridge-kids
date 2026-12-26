@@ -14,13 +14,17 @@ class QuickActionButton extends StatelessWidget {
     this.isBorder = true,
     this.lableTextStyle = MyTextStyles.caption,
     required this.onTap,
+    this.shape,
+    this.borderColor = MyColors.borderColor,
   });
   final double height;
   final Color backColor;
+  final Color? borderColor;
   final String? icon;
   final String? lable;
   final TextStyle lableTextStyle;
   final bool isBorder;
+  final BoxShape? shape;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
@@ -31,10 +35,9 @@ class QuickActionButton extends StatelessWidget {
         padding: EdgeInsets.symmetric(horizontal: 12),
         decoration: BoxDecoration(
           color: backColor,
-          borderRadius: BorderRadius.circular(24),
-          border: isBorder
-              ? Border.all(width: 1.2, color: MyColors.borderColor)
-              : null,
+          borderRadius: shape == null ? BorderRadius.circular(24) : null,
+          shape: shape != null ? shape! : BoxShape.rectangle,
+          border: isBorder ? Border.all(width: 1.2, color: borderColor!) : null,
         ),
         child: Center(
           child: Row(
@@ -46,7 +49,7 @@ class QuickActionButton extends StatelessWidget {
                         MyColors.primaryTextColor,
                         BlendMode.srcIn,
                       ),
-                      width: 20,
+                      width: 22,
                     )
                   : SizedBox(),
               lable != null && icon != null ? Gap(6) : SizedBox(),
