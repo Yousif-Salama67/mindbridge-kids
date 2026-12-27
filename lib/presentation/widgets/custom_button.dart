@@ -15,6 +15,7 @@ class CustomButton extends StatelessWidget {
     this.haveBorder = false,
     this.iconBeforeText = false,
     this.height = 60,
+    this.borderRadius = 20,
   });
 
   final double height;
@@ -25,6 +26,7 @@ class CustomButton extends StatelessWidget {
   final VoidCallback onTap;
   final bool haveBorder;
   final bool iconBeforeText;
+  final double borderRadius;
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +37,7 @@ class CustomButton extends StatelessWidget {
         height: height,
         decoration: BoxDecoration(
           color: backgroundColor,
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(borderRadius),
           border: haveBorder
               ? Border.all(width: 0.6, color: MyColors.borderColor)
               : null,

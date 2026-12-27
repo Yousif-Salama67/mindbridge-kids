@@ -41,6 +41,7 @@ class AccComposerActions extends StatelessWidget {
             backgroundColor: MyColors.primaryColor,
             textColor: MyColors.primaryTextColor,
             icon: arrowIcon,
+            borderRadius: 28,
             iconBeforeText: true,
             onTap: onSend,
           ),
