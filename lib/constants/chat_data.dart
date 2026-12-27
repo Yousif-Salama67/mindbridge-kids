@@ -13,5 +13,5 @@ class ChatData {
 
   static const quickReplies = ['ممكن أروح ركن هادي؟', 'محتاج مساعدة'];
 
-  static const botReply = 'أنا سامعك. تحب تحكيلي أكتر؟';
+  static const botReply = 'أنا سامعك. تحب تحكيلي أكتر؟ ';
 }

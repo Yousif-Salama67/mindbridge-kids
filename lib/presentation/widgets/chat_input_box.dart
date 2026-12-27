@@ -23,7 +23,7 @@ class ChatInputBox extends StatelessWidget {
             onSubmitted: (_) => onSend(),
             style: MyTextStyles.label,
             decoration: InputDecoration(
-              hintText: 'اكتب رسالتك لبيبو هنا...',
+              hintText: "اكتب رسالتك لبيبو هنا...",
               contentPadding: const EdgeInsets.symmetric(
                 horizontal: 20,
                 vertical: 14,

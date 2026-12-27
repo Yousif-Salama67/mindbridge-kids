@@ -93,8 +93,8 @@ class _ChatScreenState extends State<ChatScreen> {
                   height: 110,
                   backColor: MyColors.softBrandColor,
                   logoSize: 60,
-                  title: 'بيبو بيسمعك',
-                  desc: 'اختار مكان أو احكيلي براحتك.',
+                  title:" 'بيبو بيسمعك'",
+                  desc: "اختار مكان أو احكيلي براحتك.",
                 ),
                 const Gap(12),
                 ChatPlaceChips(

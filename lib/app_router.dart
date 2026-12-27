@@ -16,7 +16,7 @@ class AppRouter {
         return MaterialPageRoute(builder: (_) => HomeScreen());
 
        case chatScreenRoute:
-          return MaterialPageRoute(builder: (_) => ChatScreen());
+         return MaterialPageRoute(builder: (_) => ChatScreen());
 
       case feelingsScreenRoute: 
         return MaterialPageRoute(builder: (_) => FeelingsScreen());

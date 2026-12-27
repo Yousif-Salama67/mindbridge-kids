@@ -8,10 +8,10 @@ class ChatModeSelector extends StatelessWidget {
   final ValueChanged<int> onSelected;
 
   static const _modes = [
-    (Icons.keyboard_outlined, 'كتابة'),
-    (Icons.grid_view_outlined, 'بطاقات'),
-    (Icons.mic_none, 'صوت'),
-    (Icons.sign_language_outlined, 'إشارة'),
+    (Icons.keyboard_outlined, "كتابة"),
+    (Icons.grid_view_outlined, "بطاقات"),
+    (Icons.mic_none, "صوت"),
+    (Icons.sign_language_outlined, "إشارة"),
   ];
 
   @override

@@ -32,7 +32,7 @@ class FeatureCardsData {
     ),
     FeatureCardModel(
       icon: userIcon,
-      text: 'المهارات الإجتماعية',
+      text: "المهارات الإجتماعية",
       desc: "مواقف يومية",
       iconBackColor: MyColors.cardSurfaceColor,
       cardColor: MyColors.accentColor,
