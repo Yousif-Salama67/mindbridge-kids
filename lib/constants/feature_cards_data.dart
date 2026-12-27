@@ -49,7 +49,7 @@ class FeatureCardsData {
       iconSize: 24,
       iconShapeSize: 50,
       isCenter: false,
-      onTap: (){}
+      onTap: () => Navigator.pushNamed(context, accCardsScreenScreenRoute)
     ),
     FeatureCardModel(
       icon: gameIcon,
@@ -82,8 +82,8 @@ class FeatureCardsData {
       iconBackColor: MyColors.cardSurfaceColor,
       cardColor: MyColors.accentColor,
       iconShape: BoxShape.circle,
-      iconSize: 24,
-      iconShapeSize: 50,
+      iconSize: 28,
+      iconShapeSize: 60,
       onTap: () {},
     ),
     FeatureCardModel(
@@ -92,8 +92,8 @@ class FeatureCardsData {
       iconBackColor: MyColors.cardSurfaceColor,
       cardColor: MyColors.softBrandColor,
       iconShape: BoxShape.circle,
-      iconSize: 24,
-      iconShapeSize: 50,
+      iconSize: 28,
+      iconShapeSize: 60,
       onTap: () {},
     ),
     FeatureCardModel(
@@ -102,8 +102,8 @@ class FeatureCardsData {
       iconBackColor: MyColors.cardSurfaceColor,
       cardColor: MyColors.alternateColor,
       iconShape: BoxShape.circle,
-      iconSize: 24,
-      iconShapeSize: 50,
+      iconSize: 28,
+      iconShapeSize: 60,
       onTap: () {},
     ),
     FeatureCardModel(
@@ -112,8 +112,8 @@ class FeatureCardsData {
       iconBackColor: MyColors.cardSurfaceColor,
       cardColor: MyColors.secondaryColor,
       iconShape: BoxShape.circle,
-      iconSize: 24,
-      iconShapeSize: 50,
+      iconSize: 28,
+      iconShapeSize: 60,
       onTap: () {},
     ),
     FeatureCardModel(
@@ -123,8 +123,8 @@ class FeatureCardsData {
       cardColor: MyColors.mySoftRedlColor,
       titleColor: MyColors.myRedlColor,
       iconShape: BoxShape.circle,
-      iconSize: 24,
-      iconShapeSize: 50,
+      iconSize: 28,
+      iconShapeSize: 60,
       onTap: () {},
     ),
     FeatureCardModel(
@@ -133,8 +133,8 @@ class FeatureCardsData {
       iconBackColor: MyColors.softBrandColor,
       cardColor: MyColors.cardSurfaceColor,
       iconShape: BoxShape.circle,
-      iconSize: 24,
-      iconShapeSize: 50,
+      iconSize: 28,
+      iconShapeSize: 60,
       onTap: () {},
     ),
   ];

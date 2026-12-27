@@ -5,11 +5,13 @@ import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/constants/strings.dart';
 import 'package:mindbridge/business_logic/goals_cubit/goals_cubit.dart';
 import 'package:mindbridge/business_logic/goals_cubit/goals_state.dart';
+import 'package:mindbridge/presentation/widgets/backword_button.dart';
 import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/goals_category_filter.dart';
 import 'package:mindbridge/presentation/widgets/goals_scenarios_list.dart';
 import 'package:mindbridge/presentation/widgets/quick_action_button.dart';
 import 'package:mindbridge/presentation/widgets/screen_banner.dart';
+import 'package:mindbridge/presentation/widgets/support_button.dart';
 
 class ActivitiesScreen extends StatelessWidget {
   const ActivitiesScreen({super.key});
@@ -31,24 +33,10 @@ class _ActivitiesView extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyColors.backgroundColor,
       appBar: CustomAppBar(
-        leadingWidget: QuickActionButton(
-          height: 45,
-          backColor: MyColors.cardSurfaceColor,
-          icon: arrowIcon,
-          shape: .circle,
-          onTap: () => Navigator.pop(context),
-        ),
+        leadingWidget: BackwordButton(),
         title: "الأنشطة والأهداف",
         boldTextPosition: .first,
-        actions: [
-          QuickActionButton(
-            height: 45,
-            backColor: MyColors.alternateColor,
-            icon: supportIcon,
-            shape: .circle,
-            onTap: () {},
-          ),
-        ],
+        actions: [SupportButton()],
       ),
       body: SafeArea(
         child: Padding(

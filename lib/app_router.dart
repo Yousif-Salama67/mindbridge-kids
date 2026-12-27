@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:mindbridge/constants/strings.dart';
+import 'package:mindbridge/presentation/screens/acc_cards_screen.dart';
 import 'package:mindbridge/presentation/screens/activities_screen.dart';
 import 'package:mindbridge/presentation/screens/home_screen.dart';
 import 'package:mindbridge/presentation/screens/welcome_screen.dart';
@@ -22,6 +23,9 @@ class AppRouter {
       
       case activitiesScreenRoute: 
         return MaterialPageRoute(builder: (_) => ActivitiesScreen());
+      
+      case accCardsScreenScreenRoute: 
+        return MaterialPageRoute(builder: (_) => AccCardsScreen());
       
       default:
         return null;

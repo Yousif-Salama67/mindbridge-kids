@@ -7,8 +7,8 @@ import 'package:mindbridge/presentation/widgets/bebo_banner.dart';
 import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_bottom_nav_bar.dart';
 import 'package:mindbridge/presentation/widgets/feature_grid.dart';
-import 'package:mindbridge/constants/strings.dart';
-import 'package:mindbridge/presentation/widgets/quick_action_button.dart';
+import 'package:mindbridge/presentation/widgets/parent_button.dart';
+import 'package:mindbridge/presentation/widgets/support_button.dart';
 
 class HomeScreen extends StatelessWidget {
   const new({super.key});
@@ -27,19 +27,8 @@ class HomeScreen extends StatelessWidget {
         title: "مايند بريدج",
         subtitle: "أهلاً يا نور",
         actions: [
-          QuickActionButton(
-            height: 45,
-            backColor: MyColors.alternateColor,
-            icon: supportIcon,
-            lable: "مساعدة",
-            onTap: (){},
-          ),
-          QuickActionButton(
-            height: 45,
-            backColor: MyColors.cardSurfaceColor,
-            icon: lockIcon,
-            onTap: (){}
-          ),
+          SupportButton(isLable: true),
+          ParentButton()
         ],
       ),
       bottomNavigationBar: CustomBottomNavBar(),

@@ -16,8 +16,14 @@ class QuickActionButton extends StatelessWidget {
     required this.onTap,
     this.shape,
     this.borderColor = MyColors.borderColor,
+    this.borderRadius = 24,
+    this.hPadding = 12,
+    this.vPadding = 0,
   });
   final double height;
+  final double borderRadius;
+  final double hPadding;
+  final double vPadding;
   final Color backColor;
   final Color? borderColor;
   final String? icon;
@@ -32,10 +38,12 @@ class QuickActionButton extends StatelessWidget {
       onTap: onTap,
       child: Container(
         height: height,
-        padding: EdgeInsets.symmetric(horizontal: 12),
+        padding: EdgeInsets.symmetric(horizontal: hPadding, vertical: vPadding),
         decoration: BoxDecoration(
           color: backColor,
-          borderRadius: shape == null ? BorderRadius.circular(24) : null,
+          borderRadius: shape == null
+              ? BorderRadius.circular(borderRadius)
+              : null,
           shape: shape != null ? shape! : BoxShape.rectangle,
           border: isBorder ? Border.all(width: 1.2, color: borderColor!) : null,
         ),

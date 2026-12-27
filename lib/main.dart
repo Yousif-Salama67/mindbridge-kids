@@ -15,12 +15,10 @@ class MindBridge extends StatelessWidget {
       debugShowCheckedModeBanner: false,
 
       theme: ThemeData(
-    useMaterial3: true,
-    colorScheme: ColorScheme.fromSeed(
-      seedColor: MyColors.primaryColor,
-    ),
-    splashFactory: NoSplash.splashFactory,
-  ),
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: MyColors.primaryColor),
+        splashFactory: NoSplash.splashFactory,
+      ),
       locale: const Locale('ar'),
 
       supportedLocales: const [Locale('ar'), Locale('en')],

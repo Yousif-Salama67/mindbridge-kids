@@ -38,7 +38,7 @@ class FeatureCard extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        padding: isCenter ? EdgeInsets.all(24) : EdgeInsets.all(16),
+        padding: isCenter ? EdgeInsets.all(22) : EdgeInsets.all(16),
         decoration: BoxDecoration(
           border: Border.all(color: MyColors.actionColor, width: 1.6),
           borderRadius: BorderRadius.circular(24),

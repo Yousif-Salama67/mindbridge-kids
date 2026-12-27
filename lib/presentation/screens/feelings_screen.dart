@@ -8,6 +8,8 @@ import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_button.dart';
 import 'package:mindbridge/presentation/widgets/feature_grid.dart';
 import 'package:mindbridge/presentation/widgets/quick_action_button.dart';
+import 'package:mindbridge/presentation/widgets/support_button.dart';
+import 'package:mindbridge/presentation/widgets/backword_button.dart';
 
 class FeelingsScreen extends StatelessWidget {
   const FeelingsScreen({super.key});
@@ -17,13 +19,7 @@ class FeelingsScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyColors.backgroundColor,
       appBar: CustomAppBar(
-        leadingWidget: QuickActionButton(
-          height: 45,
-          backColor: MyColors.cardSurfaceColor,
-          icon: arrowIcon,
-          shape: .circle,
-          onTap: () => Navigator.pop(context),
-        ),
+        leadingWidget: BackwordButton(),
         title: "عالم المشاعر",
         boldTextPosition: .first,
         actions: [
@@ -34,13 +30,7 @@ class FeelingsScreen extends StatelessWidget {
             shape: .circle,
             onTap: (){}
           ),
-          QuickActionButton(
-            height: 45,
-            backColor: MyColors.alternateColor,
-            icon: supportIcon,
-            shape: .circle,
-            onTap: (){}
-          ),
+          SupportButton()
         ],
       ),
       body: SafeArea(

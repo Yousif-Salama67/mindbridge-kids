@@ -1,9 +1,12 @@
+// Screens Routes
 const String welcomeScreenRoute = '/';
 const String homeScreenRoute = '/home';
 const String chatScreenRoute = '/chat';
 const String feelingsScreenRoute = '/feelings';
 const String activitiesScreenRoute = '/activities';
+const String accCardsScreenScreenRoute = '/accCards';
 
+// Logo
 const logoImage = "assets/images/logo.png";
 
 const chatIcon = "assets/icons/chat-RTL.png";

@@ -7,6 +7,7 @@ import 'package:mindbridge/presentation/widgets/bebo_avatar.dart';
 import 'package:mindbridge/presentation/widgets/custom_app_bar.dart';
 import 'package:mindbridge/presentation/widgets/custom_button.dart';
 import 'package:mindbridge/presentation/widgets/feature_tag.dart';
+import 'package:mindbridge/presentation/widgets/parent_button.dart';
 import 'package:mindbridge/presentation/widgets/quick_action_button.dart';
 
 class WelcomeScreen extends StatelessWidget {
@@ -17,26 +18,18 @@ class WelcomeScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: MyColors.backgroundColor,
       appBar: CustomAppBar(
-                leadingWidget: QuickActionButton(
-                  height: 45,
-                  backColor: MyColors.primaryColor,
-                  lable: "M",
-                  lableTextStyle: MyTextStyles.title,
-                  onTap: (){},
-                ),
-                title: "مايند بريدج",
-                subtitle: "MindBridge Kids",
-                boldTextPosition: .first,
-                actions: [
-                  QuickActionButton(
-                    height: 45,
-                    backColor: MyColors.cardSurfaceColor,
-                    icon: lockIcon,
-                    lable: "ولي الأمر",
-                    onTap: (){},
-                  ),
-                ],
-              ),
+        leadingWidget: QuickActionButton(
+          height: 45,
+          backColor: MyColors.primaryColor,
+          lable: "M",
+          lableTextStyle: MyTextStyles.title,
+          onTap: () {},
+        ),
+        title: "مايند بريدج",
+        subtitle: "MindBridge Kids",
+        boldTextPosition: .first,
+        actions: [ParentButton(isLable: true)],
+      ),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
@@ -63,7 +56,7 @@ class WelcomeScreen extends StatelessWidget {
                 onTap: () {
                   Navigator.pushNamed(context, homeScreenRoute);
                 },
-                icon: Icons.arrow_forward_rounded,
+                icon: arrowIcon,
               ),
               const Gap(16),
               CustomButton(
