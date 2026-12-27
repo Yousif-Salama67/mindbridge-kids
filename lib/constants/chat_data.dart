@@ -1,20 +1,17 @@
-import 'package:mindbridge/constants/my_colors.dart';
 import 'package:mindbridge/data/models/chat_message_model.dart';
-import 'package:mindbridge/data/models/quick_reply_model.dart';
 
 class ChatData {
-  static final List<ChatMessageModel> initialMessages = [
+  static const places = ['في المدرسة', 'في البيت', 'مع أصحابي'];
+
+  static const initialMessages = [
     ChatMessageModel(
-      text: 'أهلاً يا صديقي! حابب تحكيلي عن يومك؟',
+      text: 'أهلاً يا نور! يومك في المدرسة عامل إزاي النهاردة؟ تحب تحكيلي حاجة حصلت؟',
       isBot: true,
     ),
-    ChatMessageModel(text: 'أنا مبسوط 😊', isBot: false),
+    ChatMessageModel(text: 'محتاج أستريح شوية من الدوشة.', isBot: false),
   ];
 
-  static final List<QuickReplyModel> quickReplies = [
-    QuickReplyModel(text: 'أنا مبسوط 😊', color: MyColors.softBrandColor),
-    QuickReplyModel(text: 'أنا زعلان 😢', color: MyColors.actionColor),
-    QuickReplyModel(text: 'عايز أتكلم', color: MyColors.alternateColor),
-    QuickReplyModel(text: 'مش عارف أقول', color: MyColors.alternateColor),
-  ];
+  static const quickReplies = ['ممكن أروح ركن هادي؟', 'محتاج مساعدة'];
+
+  static const botReply = 'أنا سامعك. تحب تحكيلي أكتر؟';
 }

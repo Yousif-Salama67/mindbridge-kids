@@ -15,7 +15,9 @@ class FeatureCardsData {
       iconSize: 24,
       iconShapeSize: 50,
       isCenter: false,
-      onTap: () {},
+      onTap: () {
+        Navigator.pushNamed(context, chatScreenRoute);
+      },
     ),
     FeatureCardModel(
       icon: smileIcon,
